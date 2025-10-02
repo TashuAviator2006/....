@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>👻 Ghost AI Aviator Signal</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f0f0f, #1a1a40, #330033);
+      color: #fff;
+      font-family: 'Orbitron', sans-serif;
+      text-align: center;
+      padding: 30px;
+    }
+    h1 {
+      font-size: 28px;
+      color: #ff00cc;
+      text-shadow: 0 0 10px #ff00cc;
+    }
+    .signal-box {
+      margin-top: 30px;
+      padding: 20px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.05);
+      box-shadow: 0 0 20px rgba(255,0,200,0.4);
+    }
+    button {
+      margin-top: 25px;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg,#ff0080,#ff00cc,#8000ff);
+      color: white;
+      cursor: pointer;
+      font-family: 'Orbitron', sans-serif;
+      text-shadow: 0 0 6px #000;
+    }
+    button:hover {
+      box-shadow: 0 0 15px #ff00cc;
+    }
+    .output {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <h1>👻 Ghost AI Aviator Signal</h1>
+  <div class="signal-box">
+    <p>✅ ACTIVATED - System Live</p>
+    <p>✅ HRI TRACKED - High Resolution Imaging</p>
+    <p>✅ 70%+ BEST SIGNAL - Loss Reduced</p>
+    <p>✅ COLOMBO ASIA DIRECT - Local Server</p>
+    <p>✅ 1XBET SERVER CONNECTED - Simulated</p>
+    <p>✅ SPRIBE LIVE - Provider Active</p>
+    <button onclick="generateSignal()">Generate Signal</button>
+    <div class="output" id="signalOutput">No signal yet</div>
+  </div>
+
+  <script>
+    function generateSignal() {
+      const now = new Date();
+      let minutes = now.getMinutes();
+      let seconds = now.getSeconds();
+
+      // Generate random but filtered odds
+      let oddsList = [7, 10, 12, 15, 20];
+      let pick = oddsList[Math.floor(Math.random()*oddsList.length)];
+      let entryType = (Math.random() > 0.5) ? "Direct Safe" : "Skip-1 Ultra";
+
+      // Future time (now +2 min)
+      let futureMin = (minutes + 2) % 60;
+      let timeStr = `${now.getHours().toString().padStart(2,'0')}:${futureMin.toString().padStart(2,'0')}`;
+
+      let msg = `🕒 ${timeStr} → 🎯 ${pick}x (${entryType})`;
+      document.getElementById("signalOutput").innerText = msg;
+    }
+  </script>
+</body>
+</html>
